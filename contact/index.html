@@ -1760,7 +1760,7 @@
      */
     function initRouter() {
       const initialHash = window.location.hash.replace('#', '').toLowerCase();
-      navigateTo(VALID_ROUTES.includes(initialHash) ? initialHash : 'home');
+      navigateTo(VALID_ROUTES.includes(initialHash) ? initialHash : 'contact');
     }
 
     window.addEventListener('hashchange', initRouter);
